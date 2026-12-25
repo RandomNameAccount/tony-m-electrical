@@ -5,7 +5,7 @@ Website for Tony M Electrical (tonymelectrical.com.au). One static page, `index.
 ## Before launch
 
 - [x] Phone number and public email
-- [ ] Registered name, ACN and electrical contractor licence number (Queensland requires the name and licence number in advertising). Update both Contact and the footer.
+- [ ] Tony confirms registered name (Tony M Electrical Pty Ltd), contractor licence number (75064) and ACN. Then remove their highlights in Contact and the footer. Queensland requires the name and licence number in advertising.
 - [x] Services: all domestic jobs, lighting specialist. Available 24/7, after-hours cost applies.
 - [ ] Tony confirms suburbs, and what counts as after hours
 - [ ] Tony approves the three AI illustrations, or supplies real photos. Keep the "AI illustration" labels.
