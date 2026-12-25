@@ -1,14 +1,16 @@
 # Tony M Electrical
 
-Website for Tony M Electrical (tonymelectrical.com.au). One static page: `index.html`.
+Website for Tony M Electrical (tonymelectrical.com.au). One static page, `index.html`, with pictures and the Outfit font in `assets/`.
 
 ## Before launch
 
-- [x] Phone number
-- [x] Tony is happy to show his email publicly
-- [ ] Electrical contractor licence number (Queensland requires it in advertising)
-- [ ] Tony confirms services, company name and ACN, and Springwood location
-- [ ] Logo and job photos, if he has them
-- [ ] Remove the draft bar and the `noindex` line in `index.html`
+- [x] Phone number and public email
+- [ ] Registered name, ACN and electrical contractor licence number (Queensland requires the name and licence number in advertising). Update both Contact and the footer.
+- [ ] Tony confirms services, suburbs and hours
+- [ ] Tony approves the three AI illustrations, or supplies real photos. Keep the "AI illustration" labels.
+- [ ] Recheck the smoke alarm and safety switch guidance
+- [ ] Add confirmed suburbs and hours to the JSON-LD block, and match the Google Business Profile
+- [ ] Confirm the canonical address (currently https://www.tonymelectrical.com.au/)
+- [ ] Remove the draft bar, the highlights and the `noindex` line
 - [ ] Turn on GitHub Pages and set the custom domain
-- [ ] At Conetix, change the website records only. Leave the MX and `mail` records alone: Tony's email uses this domain. The root A record is shared with the current server, so check nothing in the mail setup depends on it.
+- [ ] At Conetix, change the website records only. Leave the MX and `mail` records alone: Tony's email uses this domain.
