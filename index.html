@@ -40,8 +40,8 @@
  <h2>All your home electrical work</h2>
  <p style="margin-top:14px;max-width:62ch">From one power point to rewiring a renovation, Tony takes on all domestic electrical jobs. Lighting is his specialty.</p>
  <div class="home">
-  <div><h3>Electrical work at home</h3><ul class="jobs"><li>Add or move a power point</li><li>Replace a switch or light fitting</li><li>Put in a ceiling fan</li><li>Connect an oven or cooktop</li><li>Wire a renovation or new home</li></ul></div>
-  <figure><img src="./assets/tony/02-kitchen-720.webp" srcset="./assets/tony/02-kitchen-720.webp 720w, ./assets/tony/02-kitchen-1440.webp 1440w" sizes="(max-width:639px) calc(100vw - 40px),(max-width:999px) 48vw,370px" width="1440" height="1080" loading="lazy" alt="A double power point above a timber kitchen bench"><figcaption>AI illustration</figcaption></figure>
+  <div><h3>Electrical work at home</h3><ul class="jobs"><li>Add a power point, with USB and USB-C</li><li>Fit light switches that glow at night</li><li>Put in a ceiling fan</li><li>Connect an oven or cooktop</li><li>Wire a renovation or new home</li></ul></div>
+  <div id="kitchen"><figure class="dn"><img src="./assets/tony/02-kitchen-720.webp" srcset="./assets/tony/02-kitchen-720.webp 720w, ./assets/tony/02-kitchen-1440.webp 1440w" sizes="(max-width:639px) calc(100vw - 40px),(max-width:999px) 48vw,370px" width="1440" height="1080" loading="lazy" alt="A double power point with USB and USB-C ports above a timber kitchen bench"><img class="night" src="./assets/tony/02-kitchen-night-720.webp" srcset="./assets/tony/02-kitchen-night-720.webp 720w, ./assets/tony/02-kitchen-night-1440.webp 1440w" sizes="(max-width:639px) calc(100vw - 40px),(max-width:999px) 48vw,370px" width="1440" height="1080" loading="lazy" alt="The same kitchen at night, with light switches that have a glowing ring around each button"><figcaption>AI illustration</figcaption></figure><button class="sw" id="dn" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>See it at night</span></button></div>
   <div class="lit" id="house"><div class="dusk"><svg class="scene" viewBox="0 0 800 460" role="img" aria-label="A raised Queenslander house at dusk">
   <defs>
    <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#b9cfce"/><stop offset="1" stop-color="#6f9799"/></linearGradient>
@@ -120,6 +120,8 @@
  let r='';for(const [a,b] of [[208,334],[466,592]])for(let x=a+10;x<b;x+=12)r+=`M${x} 294V326`;
  document.getElementById('rails').innerHTML=`<path d="${r}"/>`;
  const h=document.getElementById('house'),s=document.getElementById('sw');
+ const k=document.getElementById('kitchen'),d=document.getElementById('dn');
+ d.onclick=()=>d.setAttribute('aria-pressed',k.classList.toggle('lit'));
  s.onclick=()=>s.setAttribute('aria-pressed',h.classList.toggle('lit'));
 }
 </script>
