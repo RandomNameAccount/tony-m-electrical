@@ -6,10 +6,11 @@ Website for Tony M Electrical (tonymelectrical.com.au). One static page, `index.
 
 - [x] Phone number and public email
 - [ ] Registered name, ACN and electrical contractor licence number (Queensland requires the name and licence number in advertising). Update both Contact and the footer.
-- [ ] Tony confirms services, suburbs and hours
+- [x] Services: all domestic jobs, lighting specialist. Available 24/7, after-hours cost applies.
+- [ ] Tony confirms suburbs, and what counts as after hours
 - [ ] Tony approves the three AI illustrations, or supplies real photos. Keep the "AI illustration" labels.
 - [ ] Recheck the smoke alarm and safety switch guidance
-- [ ] Add confirmed suburbs and hours to the JSON-LD block, and match the Google Business Profile
+- [ ] Add confirmed suburbs to the JSON-LD block, and match the Google Business Profile
 - [ ] Confirm the canonical address (currently https://www.tonymelectrical.com.au/)
 - [ ] Remove the draft bar, the highlights and the `noindex` line
 - [ ] Turn on GitHub Pages and set the custom domain
