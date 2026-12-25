@@ -26,6 +26,7 @@ h3{font-size:22px;line-height:1.25}
 .todo{background:#fff3bf;color:#3d3200;padding:1px 7px;border-radius:4px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:8px;background:var(--coral);color:#2b0d04;font-weight:700;text-decoration:none}
 .btn:hover{background:#ff9176}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.alt{background:#fff;color:var(--ink)}.alt:hover{background:var(--pale)}
 
 .hero{position:relative;background:linear-gradient(#083d47,#176a73 48%,#d98f78 84%,#f3b08c);color:#fff;overflow:hidden}
 .top{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding-block:20px}
@@ -77,7 +78,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 36px}
   <div class="pitch">
    <h1>Your Springwood electrician</h1>
    <p>Lights, power, switchboards and smoke alarms for homes and businesses around Springwood.</p>
-   <a class="btn" href="#contact">Ask for a quote</a>
+   <div class="acts"><a class="btn" href="tel:+61402300216">Call 0402 300 216</a><a class="btn alt" href="#contact">Ask for a quote</a></div>
    <button class="sw" id="sw" type="button" aria-pressed="true"><i aria-hidden="true"></i><span>House lights</span></button>
   </div>
  </div>
@@ -156,8 +157,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 36px}
    <a class="btn" href="mailto:tony@tonymelectrical.com.au?subject=Quote%20request">Email Tony</a>
   </div>
   <dl>
-   <dt>Phone</dt><dd><span class="todo">Number needed</span></dd>
-   <dt>Email</dt><dd>tony@tonymelectrical.com.au</dd>
+   <dt>Phone</dt><dd><a href="tel:+61402300216">0402 300 216</a></dd>
+   <dt>Email</dt><dd><a href="mailto:tony@tonymelectrical.com.au">tony@tonymelectrical.com.au</a></dd>
    <dt>Based in</dt><dd>Springwood, Queensland 4127</dd>
   </dl>
  </div>
