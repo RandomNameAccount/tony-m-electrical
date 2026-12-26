@@ -69,7 +69,7 @@ h2.h3{font-size:24px;letter-spacing:-.01em;margin-top:18px}
 @media(min-width:1000px){.feat{gap:48px!important}}
 @media(min-width:700px){.trio{grid-template-columns:repeat(3,1fr)}.feat{grid-template-columns:repeat(3,1fr);gap:28px}}
 
-/* Springwood review update */
+/* Website review update */
 .pitch .rates{font-size:16px;font-weight:600}
 .local{padding-block:48px;background:#edf6f4}
 .local h2{font-size:clamp(28px,3vw,36px)}

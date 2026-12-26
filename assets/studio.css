@@ -89,3 +89,5 @@ h1 .kicker,h2 .kicker{font-family:Outfit,Arial,sans-serif;line-height:1.4}
 .meet h2+p{margin:22px 0 26px}.meet .ph{background:#f8f5ed}
 @media(min-width:700px){.shots{grid-template-columns:1fr 1fr}.shots.three{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:800px){.meet .two{grid-template-columns:minmax(0,400px) 1fr}}
+.storyline .kicker{max-width:27em}.kicker:before{flex:none}
+@media(max-width:1000px){.storyline .kicker{max-width:350px;letter-spacing:.12em}}
