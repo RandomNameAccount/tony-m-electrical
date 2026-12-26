@@ -93,3 +93,9 @@ h1 .kicker,h2 .kicker{font-family:Outfit,Arial,sans-serif;line-height:1.4}
 @media(max-width:1000px){.storyline .kicker{max-width:350px;letter-spacing:.12em}}
 /* House light tiles on phones: room around the dot, labels level, safe with large text */
 @media(max-width:760px){.switches button{flex:1 1 0;flex-direction:column;justify-content:flex-start;gap:4px;padding:9px 3px 10px;line-height:1.25;text-align:center}.switches button svg{flex:none}.switches button[data-zone]:before{flex:none;margin:7px 0}}
+
+/* Tony Matarazzo logo: wider wordmark */
+.logo img,.top .logo img{width:300px;max-width:100%;height:auto}
+@media(max-width:1000px){.top .logo img{width:250px}}
+@media(min-width:700px) and (max-width:860px){.top .logo img{width:200px}}
+@media(min-width:700px) and (max-width:760px){.top .logo img{width:165px}}
