@@ -35,15 +35,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{text-decoration:none;font-weigh
 .home{display:grid;gap:32px 40px;margin-top:40px}
 .pair{display:grid;gap:40px 56px;margin-top:56px}
 .jobs{list-style:none;padding:0;margin-top:14px}.jobs li{padding:11px 0;border-top:1px solid #b9d3d2}
-.home img,.dusk{width:100%;aspect-ratio:4/3;border-radius:10px;object-fit:cover}
-.dusk{position:relative;overflow:hidden;background:linear-gradient(#083d47,#176a73 50%,#e39c80 92%)}
-.scene{position:absolute;overflow:visible;width:122%;max-width:none;left:-11%;bottom:0}
-.win{fill:#12414a;transition:fill .25s}.lit .win{fill:#ffe9ae}
-.glow{opacity:0;transition:opacity .25s}.lit .glow{opacity:1}
-.sw{display:inline-flex;align-items:center;gap:14px;min-height:52px;margin-top:12px;background:none;border:0;padding:0 8px 0 0;color:var(--ink);font:500 17px Outfit,"Segoe UI",Arial,sans-serif;cursor:pointer}
-.sw i{width:36px;height:50px;border-radius:5px;background:#fff;box-shadow:0 0 0 1px #9bb3b3,0 2px 5px #0003;display:grid;place-items:center}
-.sw i::after{content:"";width:13px;height:24px;border-radius:3px;background:linear-gradient(#c9cdc9 50%,#fff 50%);box-shadow:0 0 0 1px #9aa}
-.lit .sw i::after{background:linear-gradient(#fff 50%,#c9cdc9 50%)}
+.home img{width:100%;aspect-ratio:4/3;border-radius:10px;object-fit:cover}
 @media(min-width:640px){.home{grid-template-columns:1fr 1fr}.home>:first-child{grid-column:1/-1}.pair{grid-template-columns:1fr 1fr}}
 @media(min-width:1000px){.home{grid-template-columns:1fr 1fr 1fr}.home>:first-child{grid-column:auto}}
 
@@ -63,11 +55,11 @@ footer{background:var(--deep);color:#fff;font-size:16px;padding-block:36px}foote
 .steps{margin:0;padding-left:1.3em}.steps li{padding:9px 0 9px 6px}.steps li::marker{font-weight:700}
 @media(min-width:760px){.pics{grid-template-columns:1fr 1fr}}
 .dn{position:relative}.dn .night{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.lit .dn .night{opacity:1;visibility:visible}
-.trio,.feat{display:grid;gap:36px 48px;margin-top:36px}.feat{margin-top:56px}.feat h3{margin-bottom:14px}.feat img{width:100%;height:auto}.dn,.pair-img,.dusk{border-radius:10px;overflow:hidden}.dn img{display:block;width:100%;height:100%}.dn{aspect-ratio:4/3}
+.trio,.feat{display:grid;gap:36px 48px;margin-top:36px}.feat{margin-top:56px}.feat h3{margin-bottom:14px}.feat img{width:100%;height:auto}.dn,.pair-img{border-radius:10px;overflow:hidden}.dn img{display:block;width:100%;height:100%}.dn{aspect-ratio:4/3}
 .seg{display:inline-flex;margin-top:12px;border:1px solid #9bb3b3;border-radius:8px}.seg button{min-height:46px;padding:0 22px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 17px Outfit,"Segoe UI",Arial,sans-serif;cursor:pointer}.seg [aria-pressed=true]{background:var(--deep);color:#fff}
 h2.h3{font-size:24px;letter-spacing:-.01em;margin-top:18px}
 @media(min-width:1000px){.feat{gap:48px!important}}
-@media(min-width:700px){.trio{grid-template-columns:repeat(3,1fr)}.feat{grid-template-columns:repeat(3,1fr);gap:28px}}
+@media(min-width:700px){.trio{grid-template-columns:repeat(3,1fr)}.feat{grid-template-columns:1fr 1fr;gap:28px}}
 
 /* Website review update */
 .pitch .rates{font-size:16px;font-weight:600}
@@ -78,7 +70,6 @@ h2.h3{font-size:24px;letter-spacing:-.01em;margin-top:18px}
 .facts li{display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
 .facts svg{width:28px;flex:none;fill:none;stroke:var(--deep);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .feat .pair-img{aspect-ratio:4/3;object-fit:cover}
-.feat .sw{margin-top:36px}
 .details img{border-radius:12px}
 .details{align-items:start}
 .details .wide{grid-column:1/-1}.details .wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
@@ -95,7 +86,6 @@ h2.h3{font-size:24px;letter-spacing:-.01em;margin-top:18px}
 .mobile-call{display:flex;align-items:center;justify-content:center;position:fixed;bottom:0;left:0;right:0;background:var(--coral);color:var(--ink);text-decoration:none;font-weight:700;z-index:10;padding:14px 4px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -3px 15px #0002}
 body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom))}
-.feat .sw{margin-top:12px}
 .top .btn{display:none}
 .top nav{justify-content:space-between;gap:4px;font-size:16px}
 }
