@@ -15,29 +15,44 @@
 {"@context":"https://schema.org","@type":"Electrician","name":"Tony M Electrical","url":"https://www.tonymelectrical.com.au/","telephone":"+61402300216","email":"tony@tonymelectrical.com.au","legalName":"Tony M Electrical Pty Ltd","areaServed":["Springwood","Logan","Brisbane","Gold Coast","Ipswich"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}
 </script>
 <link rel="stylesheet" href="./assets/site.css">
+<link rel="stylesheet" href="./assets/studio.css">
 </head>
-<body id="top">
+<body id="top" class="front">
 
 <header class="wrap top">
- <a class="logo" href="#top"><img src="./assets/tony/logo.svg" alt="Tony M Electrical" width="237" height="75"></a>
+ <a class="logo" href="#top"><img src="./assets/tony/reverse.svg" alt="Tony M Electrical" width="237" height="75"></a>
  <nav aria-label="Main"><a href="#services">Services</a><a href="./lighting.html">Lighting</a><a href="#safety">Safety</a><a href="#contact">Contact</a></nav>
- <a class="btn" href="tel:+61402300216">Call Tony</a>
+ <a class="btn" href="tel:+61402300216">0402 300 216</a>
 </header>
 
 <main>
-<section class="hero">
- <div class="wrap"><div class="pitch">
-  <h1>Your local Springwood electrician</h1>
-  <p>Home electrical repairs, installations and lighting design. Also covering Logan, Brisbane, the Gold Coast and Ipswich.</p>
-  <p class="rates">Available 24/7 · After-hours rates apply.</p>
-  <div class="acts"><a class="btn" href="tel:+61402300216">Call Tony · 0402 300 216</a><a class="link" href="#services">See electrical services</a></div>
- </div></div>
- <figure><img src="./assets/tony/01-hero-1440.webp" srcset="./assets/tony/01-hero-720.webp 720w, ./assets/tony/01-hero-1440.webp 1440w" sizes="100vw" width="1440" height="720" fetchpriority="high" alt=""><figcaption>AI illustration</figcaption></figure>
+<section class="stage" aria-label="Interactive Queenslander">
+<div class="exterior" aria-hidden="true"><div class="frame"><img class="base" src="./assets/tony/evening.webp" srcset="./assets/tony/evening-1100.webp 1100w, ./assets/tony/evening.webp 1774w" sizes="(max-width:760px) 136vw, max(1260px, 100vw)" width="1774" height="887" alt="" fetchpriority="high"><img class="porch" src="./assets/tony/warm.webp" srcset="./assets/tony/warm-1100.webp 1100w, ./assets/tony/warm.webp 1774w" sizes="(max-width:760px) 136vw, max(1260px, 100vw)" width="1774" height="887" alt="" ><img class="garden" src="./assets/tony/warm.webp" srcset="./assets/tony/warm-1100.webp 1100w, ./assets/tony/warm.webp 1774w" sizes="(max-width:760px) 136vw, max(1260px, 100vw)" width="1774" height="887" alt="" ><img class="path" src="./assets/tony/warm.webp" srcset="./assets/tony/warm-1100.webp 1100w, ./assets/tony/warm.webp 1774w" sizes="(max-width:760px) 136vw, max(1260px, 100vw)" width="1774" height="887" alt="" ></div></div>
+<div class="wrap storyline">
+<h1><span class="kicker">Electrician in Springwood, QLD</span> Bring your<br>home to <em>life.</em></h1>
+<p>Local electrician for home repairs, installations and lighting design.</p>
+<a class="btn" href="tel:+61402300216">Call Tony · 0402 300 216</a>
+<small>Available 24/7 · After-hours rates apply<br>Licensed electrical contractor 75064</small></div>
+<div class="deck wrap">
+<div class="switches" role="group" aria-label="House lighting">
+<button id="master" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2V12 M6 5A9 9 0 1 0 18 5"/></svg><span>All lights</span></button>
+<button data-zone="porch" aria-pressed="true">Verandah</button><button data-zone="garden" aria-pressed="true">Garden</button><button data-zone="path" aria-pressed="true">Steps &amp; path</button></div>
+<small>Try the switches &nbsp; / &nbsp; AI illustration</small></div>
 </section>
-
-<section class="local"><div class="wrap two"><div><h2>Meet Tony</h2><p>Based in Springwood, Tony handles home electrical work from a single power point to a lighting plan for your whole home.</p></div><ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L3 6V12Q4 19 12 22Q20 19 21 12V6Z M8 12L11 15L16 9"/></svg>Licensed contractor 75064</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 1 0 12.01 2M12 6V12L16 14"/></svg>Available 24/7</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11L12 2L22 11M5 9V21H19V9"/></svg>Home electrical work</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17Q8 15 6 12A7 7 0 1 1 18 12Q16 15 16 17ZM9 21H15"/></svg>Lighting design</li></ul></div></section>
+<script>
+{
+const all=document.querySelector('#master'),list=[...document.querySelectorAll('[data-zone]')];
+function flip(b,on){b.setAttribute('aria-pressed',String(on));document.querySelector('.frame .'+b.dataset.zone).classList.toggle('off',!on)}
+function sync(){const n=list.filter(b=>b.getAttribute('aria-pressed')==='true').length;
+all.setAttribute('aria-pressed',n===3?'true':n===0?'false':'mixed')}
+list.forEach(b=>b.onclick=()=>{flip(b,b.getAttribute('aria-pressed')!=='true');sync()});
+all.onclick=()=>{const on=all.getAttribute('aria-pressed')!=='true';list.forEach(b=>flip(b,on));sync()}
+}
+</script>
+<section class="essay wrap"><figure><img src="./assets/tony/05-lighting-indoor-720.webp" srcset="./assets/tony/05-lighting-indoor-720.webp 720w, ./assets/tony/05-lighting-indoor-1440.webp 1440w" sizes="(max-width:760px) calc(100vw - 40px), 620px" loading="lazy" width="1440" height="960" alt="Pendants and a softly lit kitchen bench beside a reading nook"><figcaption>AI illustration</figcaption></figure>
+<div><div class="kicker">Lighting design</div><h2>One room.<br><em>Two very different evenings.</em></h2><p>Bright enough to chop the onions. Soft enough for a late dinner. See the same room with downlights alone, then with bench lights, pendants and a reading lamp.</p><a class="link" href="lighting.html">Compare the lighting &nbsp; →</a></div></section>
 <section class="band" id="services"><div class="wrap">
- <h2>Electrical services</h2>
+ <h2><span class="kicker">Electrical services</span> From a single power point<br>to a whole house.</h2><p class="bio">Based in Springwood, Tony handles everyday repairs, new installations and lighting projects across Logan, Brisbane, the Gold Coast and Ipswich.</p>
  <div class="trio">
   <div><h3>Around the home</h3><ul class="jobs"><li>USB-A and USB-C power points</li><li>Light switches</li><li>Ceiling fans</li><li>Ovens and cooktops</li></ul></div>
   <div><h3>Lighting</h3><ul class="jobs"><li>Indoor lighting</li><li>Outdoor lighting</li><li>Special projects</li></ul><p style="margin-top:10px"><a class="link" href="./lighting.html">Explore lighting design</a></p></div>
@@ -84,6 +99,16 @@
  </div>
 </div></section>
 
+<section class="band recent"><div class="wrap">
+ <h2>Recent work</h2>
+ <div class="shots">
+  <figure><!-- PHOTO 7: replace this div with <img src="./assets/tony/photo-7.webp" width="" height="" loading="lazy" alt=""> -->
+  <div class="ph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg><b>Photo 7</b><span>A finished switchboard</span></div><figcaption>Suburb and job to come</figcaption></figure>
+  <figure><!-- PHOTO 8: replace this div with <img src="./assets/tony/photo-8.webp" width="" height="" loading="lazy" alt=""> -->
+  <div class="ph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg><b>Photo 8</b><span>A ceiling fan or smoke alarm</span></div><figcaption>Suburb and job to come</figcaption></figure>
+ </div>
+</div></section>
+
 <section class="band alarm" id="safety"><div class="wrap two">
  <div><h2>Are your smoke alarms up to date?</h2>
   <p>From 1 January 2027, all existing Queensland homes must have interconnected photoelectric smoke alarms. When one detects smoke, they all sound. <a href="https://www.fire.qld.gov.au/prepare/fire/smoke-alarms">Check the rules</a></p>
@@ -92,9 +117,15 @@
  <figure><img src="./assets/tony/03-smoke-alarm-720.webp" srcset="./assets/tony/03-smoke-alarm-720.webp 720w, ./assets/tony/03-smoke-alarm-1440.webp 1440w" sizes="(max-width:799px) calc(100vw - 40px),560px" width="1440" height="960" loading="lazy" alt="A round smoke alarm on a hallway ceiling between bedrooms"><figcaption>AI illustration</figcaption></figure>
 </div></section>
 
+<section class="local meet"><div class="wrap two">
+ <figure><!-- PHOTO 1: replace this div with <img src="./assets/tony/photo-1.webp" width="" height="" loading="lazy" alt=""> -->
+  <div class="ph tall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg><b>Photo 1</b><span>Tony in his work gear</span></div></figure>
+ <div><h2>Meet Tony</h2><p>Tony is based in Springwood and does all kinds of home electrical work, with a specialty in lighting.</p></div>
+</div></section>
+
 <section class="band contact" id="contact"><div class="wrap two">
- <div><h2>Let’s get your electrical job sorted.</h2>
-  <p>Tell Tony your suburb and what needs doing.</p>
+ <div><h2>What needs doing?</h2>
+  <p>Tell Tony your suburb and a bit about the job.</p>
   <div class="acts"><a class="btn" href="tel:+61402300216">Call 0402 300 216</a></div></div>
  <dl>
   <dt>Email</dt><dd><a href="mailto:tony@tonymelectrical.com.au">tony@tonymelectrical.com.au</a></dd>

@@ -5,3 +5,4 @@ Website for Tony M Electrical, Springwood, Queensland. Two static pages, `index.
 - Keep the "AI illustration" labels on the pictures.
 - Keep the registered name and contractor licence number in Contact and the footer.
 - Remove the `noindex` line on both pages once the site is on its own domain.
+- Boxes marked "Photo 1" to "Photo 8" are placeholders. Replace each with a real photo from Tony, or remove its section, before the site moves to its own domain.

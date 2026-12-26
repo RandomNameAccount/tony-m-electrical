@@ -100,9 +100,3 @@ html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom))}
 .top nav{justify-content:space-between;gap:4px;font-size:16px}
 }
 @media(max-width:440px){.facts{grid-template-columns:1fr}.logo img{max-width:40vw}}
-
-/* Keep hero text readable over the picture on narrower desktops and tablets */
-@media(min-width:860px) and (max-width:1199px){
-.pitch{max-width:400px}
-.hero figure::before{background:linear-gradient(90deg,#083d47 30%,#083d47e6 46%,#083d4700 74%)}
-}
