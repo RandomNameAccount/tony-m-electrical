@@ -43,9 +43,11 @@
   <div><h3>Lighting</h3><ul class="jobs"><li>Indoor lighting</li><li>Outdoor lighting</li><li>Special projects</li></ul><p style="margin-top:10px"><a class="link" href="./lighting.html">More about lighting</a></p></div>
   <div><h3>Repairs and safety</h3><ul class="jobs"><li>Power that keeps tripping</li><li>Switchboards</li><li>Safety switches</li><li>Smoke alarms</li></ul></div>
  </div>
- <div class="duo">
-  <div id="kitchen"><figure class="dn"><img src="./assets/tony/02-kitchen-720.webp" srcset="./assets/tony/02-kitchen-720.webp 720w, ./assets/tony/02-kitchen-1440.webp 1440w" sizes="(max-width:699px) calc(100vw - 40px),570px" width="1440" height="1080" loading="lazy" alt="A double power point with USB and USB-C ports above a timber kitchen bench"><img class="night" src="./assets/tony/02-kitchen-night-720.webp" srcset="./assets/tony/02-kitchen-night-720.webp 720w, ./assets/tony/02-kitchen-night-1440.webp 1440w" sizes="(max-width:699px) calc(100vw - 40px),570px" width="1440" height="1080" loading="lazy" alt="The same kitchen at night, with light switches that have a glowing ring around each button"><figcaption>AI illustration</figcaption></figure><button class="sw" id="dn" type="button" aria-pressed="false"><i aria-hidden="true"></i><span>Night view</span></button></div>
-  <div class="lit" id="house"><div class="dusk"><svg class="scene" viewBox="0 0 800 460" role="img" aria-label="A raised Queenslander house at dusk">
+ <div class="feat">
+  <div id="kitchen"><h3>USB power points</h3><figure><div class="dn"><img src="./assets/tony/kitchen-day-720.webp" srcset="./assets/tony/kitchen-day-720.webp 720w, ./assets/tony/kitchen-day.webp 1448w" sizes="(max-width:699px) calc(100vw - 40px),(max-width:1260px) 31vw,370px" width="1448" height="1086" loading="lazy" alt="Australian double power point with USB-A and USB-C ports above a timber bench"><img class="night" src="./assets/tony/kitchen-night-720.webp" srcset="./assets/tony/kitchen-night-720.webp 720w, ./assets/tony/kitchen-night.webp 1448w" sizes="(max-width:699px) calc(100vw - 40px),(max-width:1260px) 31vw,370px" width="1448" height="1086" loading="lazy" alt=""></div><figcaption>AI illustration</figcaption></figure>
+   <div class="seg" role="group" aria-label="Kitchen view"><button type="button" id="day" aria-pressed="true">Day</button><button type="button" id="night" aria-pressed="false">Night</button></div></div>
+  <div><h3>Illuminated light switches</h3><figure><img class="pair-img" src="./assets/tony/switch-day-night-720.webp" srcset="./assets/tony/switch-day-night-720.webp 720w, ./assets/tony/switch-day-night.webp 1536w" sizes="(max-width:699px) calc(100vw - 40px),(max-width:1260px) 31vw,370px" width="1536" height="1024" loading="lazy" alt="Two-button wall switch in daylight and at night, with softly lit outlines around each button"><figcaption>AI illustration</figcaption></figure></div>
+  <div class="lit" id="house"><h3>Try the lights</h3><div class="dusk"><svg class="scene" viewBox="0 0 800 460" role="img" aria-label="A raised Queenslander house at dusk">
   <defs>
    <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#b9cfce"/><stop offset="1" stop-color="#6f9799"/></linearGradient>
    <radialGradient id="g"><stop stop-color="#ffe9ae" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9ae" stop-opacity="0"/></radialGradient>
@@ -113,8 +115,9 @@
  let r='';for(const [a,b] of [[208,334],[466,592]])for(let x=a+10;x<b;x+=12)r+=`M${x} 294V326`;
  document.getElementById('rails').innerHTML=`<path d="${r}"/>`;
  const h=document.getElementById('house'),s=document.getElementById('sw');
- const k=document.getElementById('kitchen'),d=document.getElementById('dn');
- d.onclick=()=>d.setAttribute('aria-pressed',k.classList.toggle('lit'));
+ const k=document.getElementById('kitchen'),D=document.getElementById('day'),N=document.getElementById('night');
+ const view=n=>{k.classList.toggle('lit',n);D.setAttribute('aria-pressed',!n);N.setAttribute('aria-pressed',n)};
+ D.onclick=()=>view(false);N.onclick=()=>view(true);
  s.onclick=()=>s.setAttribute('aria-pressed',h.classList.toggle('lit'));
 }
 </script>

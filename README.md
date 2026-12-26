@@ -9,7 +9,7 @@ Website for Tony M Electrical (tonymelectrical.com.au). Two static pages, `index
 - [x] Services: all domestic jobs, lighting specialist. Available 24/7, after-hours cost applies.
 - [x] Areas: Springwood, Logan, Brisbane, Gold Coast, Ipswich
 - [x] Tony approved the first three AI illustrations.
-- [ ] Tony approves the lighting page copy, the two lighting illustrations and the day and night kitchen illustrations. Keep the "AI illustration" labels.
+- [ ] Tony approves the lighting page copy, the two lighting illustrations and the kitchen and light switch illustrations. Keep the "AI illustration" labels.
 - [ ] Recheck the smoke alarm and safety switch guidance
 - [ ] Match the Google Business Profile
 - [ ] Confirm the canonical address (currently https://www.tonymelectrical.com.au/)
